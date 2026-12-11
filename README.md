@@ -16,7 +16,7 @@
 
 ### 🚀 About Me
 
-Backend Software Engineer with **5 years of experience** in **C# / .NET** (from legacy .NET Framework to **.NET 10**), working across high-volume regulated domains — from **fintech payments** to **ciivil identification, biometrics, and government integrations**.
+Backend Software Engineer with **5 years of experience** in **C# / .NET** (from legacy .NET Framework to **.NET 10**), working across high-volume regulated domains — from **fintech payments** to **civil identification, biometrics, and government integrations**.
 
 - 🏗️ **Current focus:** Owning the architecture of a dynamic form engine (**Modular Monolith** in .NET 10, Clean Architecture, DDD) with data-driven workflows and Server-Driven UI at [Vsoft Tecnologia](https://www.vsoft.com.br/)
 - 📐 **Architecture & Governance:** Writing ADRs with explicit trade-offs, C4 diagrams, and versioned backend-to-frontend contracts
@@ -89,14 +89,9 @@ Backend Software Engineer with **5 years of experience** in **C# / .NET** (from 
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=JuliaSSoares&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
+    src="https://streak-stats.demolab.com?user=JuliaSSoares&theme=github-dark-blue&hide_border=true"
     height="165"
-    alt="Julia Soares GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuliaSSoares&layout=compact&theme=github_dark&hide_border=true"
-    height="165"
-    alt="Top Languages"
+    alt="GitHub Streak"
   />
 </p>
 
